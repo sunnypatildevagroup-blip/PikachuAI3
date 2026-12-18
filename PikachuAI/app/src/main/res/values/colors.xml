@@ -1,0 +1,11 @@
+<resources>
+    <color name="pikachu_yellow">#FFEA00</color>
+    <color name="pikachu_yellow_dark">#F9CF00</color>
+    <color name="pikachu_cheek">#FF6B6B</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="message_sent">#E0F7FA</color>
+    <color name="message_received">#FFFFFF</color>
+</resources>

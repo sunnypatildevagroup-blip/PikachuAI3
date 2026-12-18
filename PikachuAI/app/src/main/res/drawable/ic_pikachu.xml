@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Pikachu face outline -->
+    <path
+        android:fillColor="#FFEA00"
+        android:pathData="M12,2 C7.58,2 4,5.58 4,10 C4,14.42 7.58,18 12,18 C16.42,18 20,14.42 20,10 C20,5.58 16.42,2 12,2 Z" />
+    <!-- Cheeks -->
+    <circle android:cx="8.5" android:cy="13" android:r="1.5" android:fillColor="#FF6B6B" />
+    <circle android:cx="15.5" android:cy="13" android:r="1.5" android:fillColor="#FF6B6B" />
+    <!-- Eyes -->
+    <circle android:cx="10" android:cy="10.5" android:r="1" android:fillColor="#000000" />
+    <circle android:cx="14" android:cy="10.5" android:r="1" android:fillColor="#000000" />
+    <!-- Mouth -->
+    <path android:fillColor="#000000" android:pathData="M11,13 Q12,14 13,13" android:strokeWidth="1.5" android:strokeLineCap="round" />
+</vector>

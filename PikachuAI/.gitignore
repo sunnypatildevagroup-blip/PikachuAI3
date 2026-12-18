@@ -1,0 +1,19 @@
+# Gradle files
+.gradle
+build/
+local.properties
+*.log
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# API keys - NEVER commit these
+local.properties
+*.keystore
+*.jks
